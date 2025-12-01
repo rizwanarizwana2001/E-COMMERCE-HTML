@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Animated Page</title>
+  <style>
+    body { margin:0; font-family:Arial, sans-serif; background:#f2f2f2; color:#222; }
+    header { background:#111; color:#fff; padding:20px; display:flex; justify-content:space-between; align-items:center; }
+    nav a { color:#fff; margin:0 12px; text-decoration:none; }
+    nav a:hover { text-decoration:underline; }
+    section { padding:60px 20px; }
+    h2 { margin-bottom:20px; text-align:center; }
+
+    /* HERO */
+    .hero { height:60vh; background:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1400&q=80') center/cover; display:flex; flex-direction:column; justify-content:center; align-items:center; animation: fadeIn 1.5s ease forwards; opacity:0; }
+    .hero h1{ font-size:3rem; color:#fff; text-shadow:0 4px 10px rgba(0,0,0,.6); }
+    .hero p{ color:#fff; margin-top:10px; font-size:1.2rem; }
+    .hero button{ margin-top:20px; padding:12px 28px; font-size:1rem; border:none; border-radius:25px; cursor:pointer; background:#fff; transition:.3s; }
+    .hero button:hover{ transform: scale(1.1); background:#ddd; }
+
+    @keyframes fadeIn{ from{opacity:0; transform:translateY(40px);} to{opacity:1; transform:translateY(0);} }
+
+    /* GRID FOR FEATURES / SERVICES / PRODUCTS */
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:25px; }
+    .card { background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,.1); transition:.3s; cursor:pointer; }
+    .card img { width:100%; border-radius:10px; transition:transform .3s; }
+    .card h3 { margin-top:12px; font-size:1.1rem; }
+    .card p { color:#555; font-size:.9rem; }
+    .card:hover { transform:translateY(-10px) scale(1.03); box-shadow:0 10px 20px rgba(0,0,0,.15); }
+    .card:hover img { transform: scale(1.08); }
+
+    /* CONTACT FORM */
+    form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+    input, textarea { padding:12px; border-radius:8px; border:1px solid #ccc; transition:.3s; }
+    input:hover, textarea:hover { border-color:#38bdf8; }
+    form button { padding:12px; border:none; border-radius:8px; background:#111; color:white; cursor:pointer; transition:.3s; }
+    form button:hover { background:#333; }
+
+    /* SOCIAL ICONS */
+    .social { display:flex; justify-content:center; gap:15px; margin-top:15px; }
+    .social a { color:#111; font-size:1.5rem; transition:.3s; }
+    .social a:hover { color:#38bdf8; transform:scale(1.2); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>My E-Commerce Store</h2>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Big Sale is Live!</h1>
+  <p>Discover the best deals for your needs</p>
+  <button>Shop Now</button>
+</section>
+
+<section id="about" style="background:#fff; animation:fadeIn 1s ease;">
+  <h2>About Us</h2>
+  <p style="max-width:700px; margin:auto; font-size:1.1rem; line-height:1.6; text-align:center;">
+    We are a modern online store offering top-quality products at affordable prices. Our goal is to deliver the best shopping experience with fast delivery and trusted support.
+  </p>
+</section>
+
+<section id="services" style="background:#f9f9f9; animation:fadeIn 1s ease;">
+  <h2>Our Services</h2>
+  <div class="grid" style="margin-top:30px;">
+    <div class="card">
+      <h3>Fast Delivery</h3>
+      <p>Get your products delivered quickly and safely.</p>
+    </div>
+    <div class="card">
+      <h3>24/7 Support</h3>
+      <p>We are here anytime to help you with your orders.</p>
+    </div>
+    <div class="card">
+      <h3>Easy Returns</h3>
+      <p>Hassle-free return process for all purchases.</p>
+    </div>
+  </div>
+</section>
+
+<section id="products" style="animation:fadeIn 1s ease;">
+  <h2>Featured Products</h2>
+  <div class="grid" style="margin-top:30px;">
+    <div class="card"><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"><h3>Smart Headphones</h3><p>$89.99</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2?auto=format&fit=crop&w=800&q=80"><h3>Classic Sneakers</h3><p>$129.99</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"><h3>Digital Watch</h3><p>$59.99</p></div>
+  </div>
+</section>
+
+<section id="contact" style="background:#fff; animation:fadeIn 1s ease;">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message" rows="4"></textarea>
+    <button>Send Message</button>
+  </form>
+  <div class="social">
+    <a href="#">&#xf09a;</a>
+    <a href="#">&#xf099;</a>
+    <a href="#">&#xf16d;</a>
+  </div>
+</section>
+
+<footer style="text-align:center; padding:25px; background:#111; color:#fff;">© 2025 MyStore — All Rights Reserved</footer>
+
+</body>
+</html>
